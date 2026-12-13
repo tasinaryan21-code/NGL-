@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Owner Dashboard</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow">PRIVATE AREA</div>
+      <h1>Your inbox.</h1>
+      <p class="muted">Your private message dashboard.</p>
+    </section>
+
+    <section class="panel" id="loginPanel">
+      <form id="loginForm">
+        <label for="password">Admin password</label>
+        <input id="password" type="password" required>
+        <button type="submit">Log in</button>
+        <p id="loginStatus"></p>
+      </form>
+    </section>
+
+    <section id="inboxPanel" hidden>
+      <div class="inboxHead">
+        <h2>Messages</h2>
+        <button id="logout">Log out</button>
+      </div>
+      <div id="messages" class="messages"></div>
+    </section>
+
+    <footer><a href="/">Public page</a></footer>
+  </main>
+  <script src="/admin.js"></script>
+</body>
+</html>
