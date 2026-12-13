@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Send me a message</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow">YOUR PRIVATE MESSAGE BOX</div>
+      <h1>Say what's on your mind.</h1>
+      <p class="muted">Send a message. You choose whether to include your name.</p>
+    </section>
+    <section class="panel">
+      <form id="messageForm">
+        <label for="message">Your message</label>
+        <textarea id="message" maxlength="1000" placeholder="Type something..." required></textarea>
+        <div class="checkrow">
+          <input id="identify" type="checkbox">
+          <label for="identify">I want the owner to know who sent this.</label>
+        </div>
+        <div id="nameWrap" hidden>
+          <label for="senderName">Your name or username</label>
+          <input id="senderName" maxlength="60" placeholder="Your name">
+        </div>
+        <button type="submit">Send message ↗</button>
+        <p id="status"></p>
+      </form>
+    </section>
+    <footer><a href="/admin.html">Owner login</a></footer>
+  </main>
+  <script src="/main.js"></script>
+</body>
+</html>
